@@ -18,4 +18,4 @@ jobs:
       - name: Run tests
         run: python -m unittest discover -s tests -v
       - name: Self check
-        run: python -m licenselens check . --json
+        run: python -m licenselens . --json
